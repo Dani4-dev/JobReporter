@@ -1,6 +1,18 @@
 dist/
 build/
 __pycache__/
+*.pyc
+*.pyo
+*.exe
 *.docx
 *.xlsx
-*.exe
+
+# Keep folder structure for these directories without tracking their contents
+reports/*
+!reports/.gitkeep
+
+shinseisho/*
+!shinseisho/.gitkeep
+
+templates/*
+!templates/.gitkeep
